@@ -7,11 +7,13 @@ To write a program to implement the Decision Tree Regressor Model for Predicting
 1. Hardware – PCs
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
-## Algorithm
-1. 
-2. 
-3. 
-4. 
+## Algorithm:
+
+1. Import the required libraries and load the Salary dataset from the CSV file.
+2. Preprocess the dataset by encoding the Position column and select the input features and target variable.
+3. Split the dataset into training and testing sets, then train the Decision Tree Regressor model.
+4. Predict the salary, evaluate the model using MSE, RMSE, and R² score, and predict the salary for a given position and level.
+
 
 ## Program:
 ```
