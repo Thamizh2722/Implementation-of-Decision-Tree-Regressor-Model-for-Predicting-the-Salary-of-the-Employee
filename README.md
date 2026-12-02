@@ -61,7 +61,8 @@ dt.predict([[5,6]])
 ```
 
 ## Output:
-"C:\Users\acer\OneDrive\Documents\exp 9ml.pdf"
+<img width="737" height="401" alt="image" src="https://github.com/user-attachments/assets/556cbc8b-1a82-4a5a-94eb-5cad06854d07" />
+
 
 
 ## Result:
